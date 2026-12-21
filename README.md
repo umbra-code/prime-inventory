@@ -109,7 +109,8 @@ You only need this to change the code or to keep a private copy; to use the app,
 **Steps**, in a terminal (on Windows: PowerShell or the terminal of your editor):
 
 ```bash
-git clone https://github.com/umbra-code/prime-inventory.git   # skip if you downloaded the ZIP
+# skip the clone if you downloaded the ZIP
+git clone https://github.com/umbra-code/prime-inventory.git
 cd prime-inventory        # the folder with package.json
 npm install               # downloads the dependencies; takes a minute the first time
 npm run dev               # starts the app
@@ -157,7 +158,7 @@ Warframe content belongs to Digital Extremes, whose [content policy](https://www
 | `npm run lint` | Run ESLint |
 | `npm test` | Run the unit tests once (Vitest) |
 | `npm run test:watch` | Run the unit tests in watch mode |
-| `npm run release -- <patch|minor|major>` | Release a new version (see [Releasing](#releasing)) |
+| `npm run release -- <patch\|minor\|major>` | Release a new version (see [Releasing](#releasing)) |
 
 ### Data updates
 
